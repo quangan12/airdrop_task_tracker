@@ -1,0 +1,16 @@
+{
+  "name": "02-airdrop-task-tracker",
+  "version": "1.0.0",
+  "description": "Local airdrop campaign and task tracker",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "add": "node src/index.js add",
+    "done": "node src/index.js done",
+    "list": "node src/index.js list"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
